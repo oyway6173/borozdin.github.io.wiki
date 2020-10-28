@@ -28,14 +28,14 @@
 
 <table border="2" align="center" width="50%" cellspacing="0">
 	<tr>
-		<th>столбец</th>
-		<th>столбец</th>
-		<th>столбец</th>
-	</tr>
+		<th>Участник</th>
+		<th>Действие</th>
+		<th>Ожидаемый результат</th>
+     	</tr>
 	<tr>
-		<td align="center">ячейка</td>
-		<td align="center">ячейка</td>
-		<td align="center">ячейка</td>
+		<td align="center">АД (Мастер)</td>
+		<td align="center">Получает оценку времени для каждой подзадачи, собирает sprint log, назначает исполнителей</td>
+		<td align="center">Список подзадач на канбан-доске</td>
 	</tr>
 	<tr>
 		<td align="center" colspan="3">ячейка</td>
