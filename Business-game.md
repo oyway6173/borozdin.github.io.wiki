@@ -75,10 +75,10 @@
 |--|--|--|--|
 | РП (Владелец продукта) | Бизнес-результат, решение проблем, обеспечение ресурсами | [Филиппов](https://github.com/monpase007/laba.github.io) | [Руденко](https://github.com/Ant0nRudenk0/rudenko.github.io)
 | АД (Мастер) | Диспетчирование и контроль задач, выявление проблем| [Бороздин](https://github.com/oyway6173/borozdin.github.io) | [Ефремов](https://github.com/SirAlek/EfremovAS.github.io)
-| СП (Аналитик) | Сбор и управление всеми требованиями в проекте| [Жиделёв]https://github.com/zomb009/Jidelev.github.io | [Федотов](https://github.com/FedNickS/fedotov.github.io)
+| СП (Аналитик) | Сбор и управление всеми требованиями в проекте| [Жиделёв](https://github.com/zomb009/Jidelev.github.io) | [Федотов](https://github.com/FedNickS/fedotov.github.io)
 | ВН (Дизайнер)	| Удобство использования, привлекательность продукта| [Кайкова](https://github.com/IrinaKaykova/kaikovaaIV.github.io) | [Бороздин](https://github.com/oyway6173/borozdin.github.io)
 | БА (Тестировщик) | Выявление бизнес-проблем, способы тестирования| [Руденко](https://github.com/Ant0nRudenk0/rudenko.github.io) | [Кайкова](https://github.com/IrinaKaykova/kaikovaaIV.github.io)
-| НИ (Архитектор) | Структура продукта, инструменты разработки и поставки| [Поздеев](https://github.com/viktorpozdeev/-viktorpozdeev-.gith..) | [Жиделёв]https://github.com/zomb009/Jidelev.github.io
+| НИ (Архитектор) | Структура продукта, инструменты разработки и поставки| [Поздеев](https://github.com/viktorpozdeev/-viktorpozdeev-.gith..) | [Жиделёв](https://github.com/zomb009/Jidelev.github.io)
 | ПП (Программист) | Стиль и способы разработки, используемые фреймворки| [Ефремов](https://github.com/SirAlek/EfremovAS.github.io) | [Филиппов](https://github.com/monpase007/laba.github.io)
 | КО (Тех.писатель) | Документирование проекта и продукта| [Федотов](https://github.com/FedNickS/fedotov.github.io) | [Поздеев](https://github.com/viktorpozdeev/-viktorpozdeev-.gith..)
 
